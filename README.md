@@ -119,4 +119,4 @@ This project is part of my journey toward becoming an **AI Engineer**, focusing 
 
 Here is a preview of my weather report running locally:
 
-![CLI Chatbot Demo](screenshorts/output.png)
+![Weather API Output](screenshots/output.png)
