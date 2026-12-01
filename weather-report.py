@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-CITY = os.getenv("CITY", "chennai")
+CITY = os.getenv("CITY", "Chennai")
 LATITUDE = float(os.getenv("LATITUDE", 13.0827))
 LONGITUDE = float(os.getenv("LONGITUDE", 80.2707))
 
