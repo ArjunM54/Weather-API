@@ -117,6 +117,6 @@ This project is part of my journey toward becoming an **AI Engineer**, focusing 
 
 ⭐ If you find this project interesting, feel free to explore the repository!
 
-Here is a preview of my CLI AI Chatbot running locally:
+Here is a preview of my weather report running locally:
 
 ![CLI Chatbot Demo](screenshorts/output.png)
